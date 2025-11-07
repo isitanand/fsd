@@ -1,0 +1,7 @@
+.container{
+  border: 2px solid black;
+  background: rgb(126, 122, 122);
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
